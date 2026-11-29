@@ -28,9 +28,13 @@ app.get('/api/protected', protect, (req, res) => {
     res.json({ message: 'You accessed a protected route!', user: req.user });
 });
 
-// Course Routes (السطرين الجداد)
+// Course Routes
 const courseRoutes = require('./routes/courseRoutes');
 app.use('/api/courses', courseRoutes);
+
+// Assignment Routes (السطرين الجداد)
+const assignmentRoutes = require('./routes/assignmentRoutes');
+app.use('/api/assignments', assignmentRoutes);
 
 // تشغيل الداتابيز والسيرفر
 connectDB();
