@@ -1,8 +1,7 @@
 const dns = require('dns');
-dns.setServers(['8.8.8.8', '8.8.4.4']); // بيجبر الكود يستخدم DNS بتاع جوجل عشان يحل مشكلة الشبكة
+dns.setServers(['8.8.8.8', '8.8.4.4']);
 
 require('dotenv').config();
-
 const express = require('express');
 const connectDB = require('./config/db');
 const app = express();
@@ -12,9 +11,21 @@ const cors = require('cors');
 app.use(cors());
 app.use(express.json());
 
+// استدعاء الميدل وير
+const { protect } = require('./middleware/authMiddleware');
+
+// Routes
+const authRoutes = require('./routes/authRoutes');
+app.use('/api/auth', authRoutes);
+
 // Route أساسي
 app.get('/', (req, res) => {
     res.send('Online University Course Management System API is running...');
+});
+
+// Route محمي (مش أي حد يقدر يدخله)
+app.get('/api/protected', protect, (req, res) => {
+    res.json({ message: 'You accessed a protected route!', user: req.user });
 });
 
 // تشغيل الداتابيز والسيرفر
