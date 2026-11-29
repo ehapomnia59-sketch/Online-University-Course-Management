@@ -1,0 +1,30 @@
+{
+    "name": "online-university-course-management",
+    "version": "1.0.0",
+    "description": "Advanced Software Engineering Project",
+    "main": "index.js",
+    "scripts": {
+        "start": "node server.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ehapomnia59-sketch/Online-University-Course-Management.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "bugs": {
+        "url": "https://github.com/ehapomnia59-sketch/Online-University-Course-Management/issues"
+    },
+    "homepage": "https://github.com/ehapomnia59-sketch/Online-University-Course-Management#readme",
+    "dependencies": {
+        "bcryptjs": "^3.0.3",
+        "cors": "^2.8.6",
+        "dotenv": "^18.0.10",
+        "express": "^5.3.0",
+        "jsonwebtoken": "^9.0.3",
+        "mongoose": "^9.13.1"
+    }
+}
