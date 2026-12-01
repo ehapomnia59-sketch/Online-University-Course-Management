@@ -11,6 +11,9 @@ const cors = require('cors');
 app.use(cors());
 app.use(express.json());
 
+// عشان نخلي الملفات المرفوعة متاحة للعرض
+app.use('/uploads', express.static('uploads'));
+
 // استدعاء الميدل وير
 const { protect } = require('./middleware/authMiddleware');
 
@@ -32,7 +35,7 @@ app.get('/api/protected', protect, (req, res) => {
 const courseRoutes = require('./routes/courseRoutes');
 app.use('/api/courses', courseRoutes);
 
-// Assignment Routes (السطرين الجداد)
+// Assignment Routes
 const assignmentRoutes = require('./routes/assignmentRoutes');
 app.use('/api/assignments', assignmentRoutes);
 

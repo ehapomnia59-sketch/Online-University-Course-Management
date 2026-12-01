@@ -1,51 +1,54 @@
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f9;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    margin: 0;
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.container {
-    background: white;
-    padding: 30px;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    width: 350px;
-    text-align: center;
+
+/* تنسيق شريط التنقل */
+
+.custom-navbar {
+    background-color: #fdfbf7 !important;
+    /* لون بيج فاتح جداً */
+    border-bottom: 3px solid #800000;
+    /* خط باللون الأحمر الماروني */
 }
 
-input,
-select,
-button {
-    width: 100%;
-    padding: 10px;
-    margin: 10px 0;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    box-sizing: border-box;
+.text-maroon {
+    color: #800000;
+    /* لون المعهد الماروني */
+    font-size: 1.2rem;
 }
 
-button {
-    background-color: #28a745;
-    color: white;
+.logo-img {
+    object-fit: contain;
+    /* عشان اللوجو ميتبوظش */
+    border: 1px solid #ddd;
+    padding: 2px;
+}
+
+
+/* تنسيق الكروت */
+
+.card {
     border: none;
-    cursor: pointer;
-    font-weight: bold;
-}
-
-button:hover {
-    background-color: #218838;
-}
-
-.logout-btn {
-    background-color: #dc3545;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
     margin-bottom: 20px;
 }
 
-a {
-    color: #007bff;
-    text-decoration: none;
+.hidden {
+    display: none !important;
+}
+
+
+/* تنسيق الأزرار الأساسية */
+
+.btn-primary {
+    background-color: #800000;
+    /* تغيير لون الزرار للأحمر الماروني */
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #5c0000;
 }
